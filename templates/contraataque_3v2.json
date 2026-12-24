@@ -1,0 +1,193 @@
+{
+  "id": "tpl-contraataque-3v2",
+  "titulo": "Contraataque 3 contra 2 con cambio de banda",
+  "descripcion": "Transición rápida de 3 atacantes frente a 2 centrales: conducción central, apertura a derecha y pase de la muerte al lado opuesto.",
+  "duracion": 7.0,
+  "soloJugadoresReales": false,
+  "esTrackingDenso": false,
+  "pasosTacticos": [
+    "El mediapunta (#10) conduce por el carril central para fijar a los dos centrales.",
+    "Abre raso al extremo derecho (#7), que atrae al central de su lado.",
+    "El #7 cruza el pase raso al segundo palo para que el extremo izquierdo (#11) defina de primeras."
+  ],
+  "jugadores": [
+    {
+      "id": "azul-10",
+      "nombre": "Mediapunta",
+      "equipo": "azul",
+      "dorsal": 10,
+      "altura": 1.76,
+      "complexion": "delgado",
+      "tonoPiel": "#e8be9e",
+      "colorPelo": "#241912",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "azul-7",
+      "nombre": "Extremo Der.",
+      "equipo": "azul",
+      "dorsal": 7,
+      "altura": 1.78,
+      "complexion": "delgado",
+      "tonoPiel": "#d99e73",
+      "colorPelo": "#181412",
+      "estiloPelo": "rapado"
+    },
+    {
+      "id": "azul-11",
+      "nombre": "Extremo Izq.",
+      "equipo": "azul",
+      "dorsal": 11,
+      "altura": 1.80,
+      "complexion": "normal",
+      "tonoPiel": "#f0c4a0",
+      "colorPelo": "#3b2a1e",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "rojo-4",
+      "nombre": "Central Der.",
+      "equipo": "rojo",
+      "dorsal": 4,
+      "altura": 1.88,
+      "complexion": "fuerte",
+      "tonoPiel": "#e5b592",
+      "colorPelo": "#261b14",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "rojo-5",
+      "nombre": "Central Izq.",
+      "equipo": "rojo",
+      "dorsal": 5,
+      "altura": 1.86,
+      "complexion": "fuerte",
+      "tonoPiel": "#c68b59",
+      "colorPelo": "#181412",
+      "estiloPelo": "rapado"
+    },
+    {
+      "id": "rojo-1",
+      "nombre": "Portero",
+      "equipo": "rojo",
+      "dorsal": 1,
+      "altura": 1.92,
+      "complexion": "normal",
+      "tonoPiel": "#f4cbb0",
+      "colorPelo": "#2e2118",
+      "estiloPelo": "corto"
+    }
+  ],
+  "keyframes": [
+    {
+      "t": 0,
+      "balon": { "x": 48, "y": 0, "z": 50, "estado": "CARRIED", "portadorId": "azul-10" },
+      "jugadores": [
+        { "id": "azul-10", "x": 48, "z": 50 },
+        { "id": "azul-7", "x": 46, "z": 74 },
+        { "id": "azul-11", "x": 46, "z": 26 },
+        { "id": "rojo-4", "x": 64, "z": 58 },
+        { "id": "rojo-5", "x": 64, "z": 42 },
+        { "id": "rojo-1", "x": 93, "z": 50 }
+      ]
+    },
+    {
+      "t": 2.0,
+      "balon": {
+        "x": 63,
+        "y": 0,
+        "z": 52,
+        "estado": "IN_FLIGHT",
+        "origenId": "azul-10",
+        "destinoId": "azul-7",
+        "alturaPase": "ground",
+        "curvaXZ": 0.4
+      },
+      "jugadores": [
+        { "id": "azul-10", "x": 63, "z": 52 },
+        { "id": "azul-7", "x": 62, "z": 74 },
+        { "id": "azul-11", "x": 61, "z": 28 },
+        { "id": "rojo-4", "x": 76, "z": 58 },
+        { "id": "rojo-5", "x": 76, "z": 44 },
+        { "id": "rojo-1", "x": 94, "z": 50 }
+      ]
+    },
+    {
+      "t": 3.6,
+      "balon": { "x": 74, "y": 0, "z": 72, "estado": "CARRIED", "portadorId": "azul-7" },
+      "jugadores": [
+        { "id": "azul-10", "x": 73, "z": 52 },
+        { "id": "azul-7", "x": 74, "z": 72 },
+        { "id": "azul-11", "x": 73, "z": 30 },
+        { "id": "rojo-4", "x": 83, "z": 64 },
+        { "id": "rojo-5", "x": 84, "z": 46 },
+        { "id": "rojo-1", "x": 95, "z": 52 }
+      ]
+    },
+    {
+      "t": 4.8,
+      "balon": {
+        "x": 83,
+        "y": 0,
+        "z": 69,
+        "estado": "IN_FLIGHT",
+        "origenId": "azul-7",
+        "destinoId": "azul-11",
+        "alturaPase": "ground",
+        "curvaXZ": -0.3
+      },
+      "jugadores": [
+        { "id": "azul-10", "x": 80, "z": 53 },
+        { "id": "azul-7", "x": 83, "z": 69 },
+        { "id": "azul-11", "x": 81, "z": 35 },
+        { "id": "rojo-4", "x": 87, "z": 65 },
+        { "id": "rojo-5", "x": 88, "z": 50 },
+        { "id": "rojo-1", "x": 96, "z": 53 }
+      ]
+    },
+    {
+      "t": 6.2,
+      "balon": {
+        "x": 89,
+        "y": 0,
+        "z": 41,
+        "estado": "IN_FLIGHT",
+        "origenId": "azul-11",
+        "alturaPase": "ground",
+        "curvaXZ": 0.4
+      },
+      "jugadores": [
+        { "id": "azul-10", "x": 84, "z": 54 },
+        { "id": "azul-7", "x": 86, "z": 66 },
+        { "id": "azul-11", "x": 89, "z": 41 },
+        { "id": "rojo-4", "x": 90, "z": 60 },
+        { "id": "rojo-5", "x": 91, "z": 47 },
+        { "id": "rojo-1", "x": 96.5, "z": 48 }
+      ]
+    },
+    {
+      "t": 7.0,
+      "balon": { "x": 101, "y": 5, "z": 53.2, "estado": "IN_FLIGHT" },
+      "jugadores": [
+        { "id": "azul-10", "x": 86, "z": 54 },
+        { "id": "azul-7", "x": 87, "z": 64 },
+        { "id": "azul-11", "x": 91, "z": 42 },
+        { "id": "rojo-4", "x": 91, "z": 58 },
+        { "id": "rojo-5", "x": 92, "z": 47 },
+        { "id": "rojo-1", "x": 97.2, "z": 50.5 }
+      ]
+    }
+  ],
+  "eventos": [
+    { "t": 0, "tipo": "conduccion", "jugadorId": "azul-10", "descripcion": "Conducción rápida de 16 m por el centro" },
+    { "t": 2.0, "tipo": "pase", "jugadorId": "azul-10", "receptorId": "azul-7", "passHeight": "ground", "descripcion": "Apertura rasa de 18 m a la banda derecha" },
+    { "t": 3.6, "tipo": "conduccion", "jugadorId": "azul-7", "descripcion": "Conducción de 10 m entrando al vértice del área" },
+    { "t": 4.8, "tipo": "pase", "jugadorId": "azul-7", "receptorId": "azul-11", "passHeight": "ground", "descripcion": "Pase cruzado raso de 20 m al lado contrario" },
+    { "t": 6.2, "tipo": "tiro", "jugadorId": "azul-11", "bodyPart": "right_foot", "strikePart": "inside", "descripcion": "Remate cruzado de primeras desde 15 m" },
+    { "t": 7.0, "tipo": "gol", "jugadorId": "azul-11", "descripcion": "Gol raso pegado al palo derecho" }
+  ],
+  "fuente": {
+    "tipo": "manual",
+    "etiqueta": "Plantilla táctica (tactical_template) · Rivales orientativos"
+  }
+}
