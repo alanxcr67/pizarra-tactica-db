@@ -1,0 +1,164 @@
+{
+  "id": "tpl-pared-frontal",
+  "titulo": "Pared frontal en la frontal del área",
+  "descripcion": "El mediapunta fija al central, se apoya de cara en el delantero y recibe la devolución de primeras al espacio para definir.",
+  "duracion": 4.0,
+  "soloJugadoresReales": false,
+  "esTrackingDenso": false,
+  "pasosTacticos": [
+    "El mediapunta (#10) conduce hacia la frontal para atraer al central.",
+    "Combina raso con el delantero (#9), que devuelve de primeras al espacio.",
+    "El #10 entra en el área y remata cruzado al palo largo."
+  ],
+  "jugadores": [
+    {
+      "id": "azul-10",
+      "nombre": "Mediapunta",
+      "equipo": "azul",
+      "dorsal": 10,
+      "altura": 1.75,
+      "complexion": "delgado",
+      "tonoPiel": "#e8be9e",
+      "colorPelo": "#241912",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "azul-9",
+      "nombre": "Delantero",
+      "equipo": "azul",
+      "dorsal": 9,
+      "altura": 1.84,
+      "complexion": "fuerte",
+      "tonoPiel": "#d99e73",
+      "colorPelo": "#181412",
+      "estiloPelo": "rapado"
+    },
+    {
+      "id": "rojo-4",
+      "nombre": "Central Der.",
+      "equipo": "rojo",
+      "dorsal": 4,
+      "altura": 1.88,
+      "complexion": "fuerte",
+      "tonoPiel": "#f0c4a0",
+      "colorPelo": "#3b2a1e",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "rojo-5",
+      "nombre": "Central Izq.",
+      "equipo": "rojo",
+      "dorsal": 5,
+      "altura": 1.87,
+      "complexion": "fuerte",
+      "tonoPiel": "#d99e73",
+      "colorPelo": "#181412",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "rojo-1",
+      "nombre": "Portero",
+      "equipo": "rojo",
+      "dorsal": 1,
+      "altura": 1.91,
+      "complexion": "normal",
+      "tonoPiel": "#f4cbb0",
+      "colorPelo": "#2e2118",
+      "estiloPelo": "corto"
+    }
+  ],
+  "keyframes": [
+    {
+      "t": 0,
+      "balon": { "x": 66, "y": 0, "z": 54, "estado": "CARRIED", "portadorId": "azul-10" },
+      "jugadores": [
+        { "id": "azul-10", "x": 66, "z": 54 },
+        { "id": "azul-9", "x": 81, "z": 48 },
+        { "id": "rojo-4", "x": 83, "z": 52 },
+        { "id": "rojo-5", "x": 84, "z": 44 },
+        { "id": "rojo-1", "x": 96.5, "z": 50 }
+      ]
+    },
+    {
+      "t": 1.2,
+      "balon": {
+        "x": 73,
+        "y": 0,
+        "z": 53,
+        "estado": "IN_FLIGHT",
+        "origenId": "azul-10",
+        "destinoId": "azul-9",
+        "alturaPase": "ground",
+        "curvaXZ": 0
+      },
+      "jugadores": [
+        { "id": "azul-10", "x": 73, "z": 53 },
+        { "id": "azul-9", "x": 82, "z": 48 },
+        { "id": "rojo-4", "x": 82, "z": 52 },
+        { "id": "rojo-5", "x": 84, "z": 45 },
+        { "id": "rojo-1", "x": 96.5, "z": 50 }
+      ]
+    },
+    {
+      "t": 2.0,
+      "balon": {
+        "x": 82,
+        "y": 0,
+        "z": 48,
+        "estado": "IN_FLIGHT",
+        "origenId": "azul-9",
+        "destinoId": "azul-10",
+        "alturaPase": "ground",
+        "curvaXZ": 0.3
+      },
+      "jugadores": [
+        { "id": "azul-10", "x": 79, "z": 55 },
+        { "id": "azul-9", "x": 82, "z": 48 },
+        { "id": "rojo-4", "x": 82.5, "z": 50.5 },
+        { "id": "rojo-5", "x": 84, "z": 46 },
+        { "id": "rojo-1", "x": 96.8, "z": 50 }
+      ]
+    },
+    {
+      "t": 3.1,
+      "balon": {
+        "x": 88,
+        "y": 0,
+        "z": 55,
+        "estado": "IN_FLIGHT",
+        "origenId": "azul-10",
+        "alturaPase": "ground",
+        "curvaXZ": 0.5
+      },
+      "jugadores": [
+        { "id": "azul-10", "x": 88, "z": 55 },
+        { "id": "azul-9", "x": 84, "z": 46 },
+        { "id": "rojo-4", "x": 86, "z": 52 },
+        { "id": "rojo-5", "x": 87, "z": 47 },
+        { "id": "rojo-1", "x": 97, "z": 51.5 }
+      ]
+    },
+    {
+      "t": 4.0,
+      "balon": { "x": 101, "y": 4, "z": 46.8, "estado": "IN_FLIGHT" },
+      "jugadores": [
+        { "id": "azul-10", "x": 90, "z": 55 },
+        { "id": "azul-9", "x": 85, "z": 45 },
+        { "id": "rojo-4", "x": 88, "z": 53 },
+        { "id": "rojo-5", "x": 89, "z": 47 },
+        { "id": "rojo-1", "x": 97.5, "z": 48.5 }
+      ]
+    }
+  ],
+  "eventos": [
+    { "t": 0, "tipo": "conduccion", "jugadorId": "azul-10", "descripcion": "Conducción frontal de 7 m fijando al central" },
+    { "t": 1.2, "tipo": "pase", "jugadorId": "azul-10", "receptorId": "azul-9", "passHeight": "ground", "descripcion": "Pase raso de 10 m al apoyo del delantero" },
+    { "t": 2.0, "tipo": "pase", "jugadorId": "azul-9", "receptorId": "azul-10", "passHeight": "ground", "descripcion": "Devolución de primeras de 8 m al espacio" },
+    { "t": 3.1, "tipo": "tiro", "jugadorId": "azul-10", "bodyPart": "right_foot", "strikePart": "inside", "descripcion": "Remate cruzado desde 15 m" },
+    { "t": 4.0, "tipo": "gol", "jugadorId": "azul-10", "descripcion": "Gol raso ajustado al palo izquierdo" }
+  ],
+  "fuente": {
+    "tipo": "manual",
+    "etiqueta": "Plantilla táctica (tactical_template) · Rivales orientativos"
+  }
+}
