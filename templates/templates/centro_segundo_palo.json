@@ -1,0 +1,158 @@
+{
+  "id": "tpl-centro-segundo-palo",
+  "titulo": "Centro desde banda derecha y cabezazo al segundo palo",
+  "descripcion": "El extremo derecho gana línea de fondo y pone un centro aéreo al segundo palo mientras el delantero arrastra marcas al primero.",
+  "duracion": 4.2,
+  "soloJugadoresReales": false,
+  "esTrackingDenso": false,
+  "pasosTacticos": [
+    "El extremo derecho (#7) profundiza por banda para ganar ángulo de centro.",
+    "El delantero (#9) ataca el primer palo arrastrando al central.",
+    "El #7 envía un centro aéreo al segundo palo y el extremo izquierdo (#11) salta para cabecear cruzado a gol."
+  ],
+  "jugadores": [
+    {
+      "id": "azul-7",
+      "nombre": "Extremo Der.",
+      "equipo": "azul",
+      "dorsal": 7,
+      "altura": 1.77,
+      "complexion": "delgado",
+      "tonoPiel": "#d99e73",
+      "colorPelo": "#181412",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "azul-9",
+      "nombre": "Delantero",
+      "equipo": "azul",
+      "dorsal": 9,
+      "altura": 1.85,
+      "complexion": "fuerte",
+      "tonoPiel": "#e8be9e",
+      "colorPelo": "#261b14",
+      "estiloPelo": "rapado"
+    },
+    {
+      "id": "azul-11",
+      "nombre": "Extremo Izq.",
+      "equipo": "azul",
+      "dorsal": 11,
+      "altura": 1.80,
+      "complexion": "normal",
+      "tonoPiel": "#f0c4a0",
+      "colorPelo": "#3b2a1e",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "rojo-4",
+      "nombre": "Central",
+      "equipo": "rojo",
+      "dorsal": 4,
+      "altura": 1.89,
+      "complexion": "fuerte",
+      "tonoPiel": "#e5b592",
+      "colorPelo": "#241912",
+      "estiloPelo": "corto"
+    },
+    {
+      "id": "rojo-2",
+      "nombre": "Lateral Izq.",
+      "equipo": "rojo",
+      "dorsal": 2,
+      "altura": 1.79,
+      "complexion": "normal",
+      "tonoPiel": "#c68b59",
+      "colorPelo": "#181412",
+      "estiloPelo": "rapado"
+    },
+    {
+      "id": "rojo-1",
+      "nombre": "Portero",
+      "equipo": "rojo",
+      "dorsal": 1,
+      "altura": 1.92,
+      "complexion": "normal",
+      "tonoPiel": "#f4cbb0",
+      "colorPelo": "#2e2118",
+      "estiloPelo": "corto"
+    }
+  ],
+  "keyframes": [
+    {
+      "t": 0,
+      "balon": { "x": 75, "y": 0, "z": 86, "estado": "CARRIED", "portadorId": "azul-7" },
+      "jugadores": [
+        { "id": "azul-7", "x": 75, "z": 86 },
+        { "id": "azul-9", "x": 76, "z": 54 },
+        { "id": "azul-11", "x": 74, "z": 28 },
+        { "id": "rojo-4", "x": 82, "z": 58 },
+        { "id": "rojo-2", "x": 82, "z": 38 },
+        { "id": "rojo-1", "x": 96, "z": 53 }
+      ]
+    },
+    {
+      "t": 1.8,
+      "balon": {
+        "x": 88,
+        "y": 0,
+        "z": 88,
+        "estado": "IN_FLIGHT",
+        "origenId": "azul-7",
+        "destinoId": "azul-11",
+        "alturaPase": "high",
+        "curvaXZ": 0.9
+      },
+      "jugadores": [
+        { "id": "azul-7", "x": 88, "z": 88 },
+        { "id": "azul-9", "x": 87, "z": 58 },
+        { "id": "azul-11", "x": 85, "z": 36 },
+        { "id": "rojo-4", "x": 90, "z": 60 },
+        { "id": "rojo-2", "x": 90, "z": 44 },
+        { "id": "rojo-1", "x": 96.8, "z": 54 }
+      ]
+    },
+    {
+      "t": 3.5,
+      "balon": {
+        "x": 93,
+        "y": 21,
+        "z": 42,
+        "estado": "IN_FLIGHT",
+        "origenId": "azul-11",
+        "alturaPase": "low",
+        "curvaXZ": 0
+      },
+      "jugadores": [
+        { "id": "azul-7", "x": 90, "z": 86 },
+        { "id": "azul-9", "x": 93, "z": 57 },
+        { "id": "azul-11", "x": 93, "z": 42, "y": 6 },
+        { "id": "rojo-4", "x": 94, "z": 58 },
+        { "id": "rojo-2", "x": 93.5, "z": 46 },
+        { "id": "rojo-1", "x": 97, "z": 50 }
+      ]
+    },
+    {
+      "t": 4.2,
+      "balon": { "x": 101, "y": 6, "z": 52.5, "estado": "IN_FLIGHT" },
+      "jugadores": [
+        { "id": "azul-7", "x": 91, "z": 85 },
+        { "id": "azul-9", "x": 94, "z": 56 },
+        { "id": "azul-11", "x": 94, "z": 43, "y": 0 },
+        { "id": "rojo-4", "x": 95, "z": 57 },
+        { "id": "rojo-2", "x": 94.5, "z": 47 },
+        { "id": "rojo-1", "x": 97.5, "z": 51 }
+      ]
+    }
+  ],
+  "eventos": [
+    { "t": 0, "tipo": "conduccion", "jugadorId": "azul-7", "descripcion": "Conducción de 14 m por banda derecha" },
+    { "t": 1.8, "tipo": "centro", "jugadorId": "azul-7", "receptorId": "azul-11", "passHeight": "high", "descripcion": "Centro aéreo de 32 m al segundo palo" },
+    { "t": 3.5, "tipo": "salto_remate", "jugadorId": "azul-11", "bodyPart": "head", "descripcion": "Salto y cabezazo picado desde 11 m" },
+    { "t": 4.2, "tipo": "gol", "jugadorId": "azul-11", "descripcion": "Gol de cabeza cruzado al palo derecho" }
+  ],
+  "fuente": {
+    "tipo": "manual",
+    "etiqueta": "Plantilla táctica (tactical_template) · Rivales orientativos"
+  }
+}
