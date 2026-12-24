@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "actualizado": "2026-12-24",
+  "base_url": "https://raw.githubusercontent.com/alanxcr67/pizarra-tactica-db/main/",
+  "entradas": [
+    {
+      "id": "tpl-contraataque-3v2",
+      "titulo": "Contraataque 3 contra 2 con cambio de banda",
+      "tipo": "plantilla",
+      "categoria": "contraataque",
+      "tags": ["transicion", "3v2", "velocidad", "pase_espacio", "contra"],
+      "equipo": "generico",
+      "jugador_clave": "Mediapunta",
+      "minuto": null,
+      "match_id": null,
+      "procedencia": "tactical_template",
+      "posiciones_rivales": "tactical_template",
+      "calidad_datos": "plantilla_validada",
+      "espejable": true,
+      "archivo": "templates/contraataque_3v2.json"
+    },
+    {
+      "id": "tpl-pared-frontal",
+      "titulo": "Pared frontal en la frontal del área",
+      "tipo": "plantilla",
+      "categoria": "ataque_posicional",
+      "tags": ["pared", "combinacion", "frontal", "uno_dos", "remate"],
+      "equipo": "generico",
+      "jugador_clave": "Mediapunta",
+      "minuto": null,
+      "match_id": null,
+      "procedencia": "tactical_template",
+      "posiciones_rivales": "tactical_template",
+      "calidad_datos": "plantilla_validada",
+      "espejable": true,
+      "archivo": "templates/pared_frontal.json"
+    },
+    {
+      "id": "tpl-centro-segundo-palo",
+      "titulo": "Centro desde banda derecha y cabezazo al segundo palo",
+      "tipo": "plantilla",
+      "categoria": "juego_exterior",
+      "tags": ["centro", "banda", "segundo_palo", "cabezazo", "remate_aereo"],
+      "equipo": "generico",
+      "jugador_clave": "Extremo Izq.",
+      "minuto": null,
+      "match_id": null,
+      "procedencia": "tactical_template",
+      "posiciones_rivales": "tactical_template",
+      "calidad_datos": "plantilla_validada",
+      "espejable": true,
+      "archivo": "templates/centro_segundo_palo.json"
+    }
+  ]
+}
